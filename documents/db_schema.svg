@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="230" viewBox="0 0 900 230">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#57606a"/>
+    </marker>
+  </defs>
+  <rect width="900" height="230" fill="#ffffff"/>
+
+  <!-- players -->
+  <rect x="40" y="30" width="280" height="90" rx="6" fill="#f6f8fa" stroke="#d0d7de"/>
+  <rect x="40" y="30" width="280" height="30" rx="6" fill="#eaeef2" stroke="#d0d7de"/>
+  <rect x="40" y="52" width="280" height="8" fill="#eaeef2"/>
+  <text x="56" y="50" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="600" fill="#24292f">players</text>
+  <text x="56" y="80" font-family="Consolas, monospace" font-size="13" fill="#24292f">id</text>
+  <text x="130" y="80" font-family="Consolas, monospace" font-size="13" fill="#57606a">integer</text>
+  <line x1="40" y1="90" x2="320" y2="90" stroke="#d8dee4"/>
+  <text x="56" y="110" font-family="Consolas, monospace" font-size="13" fill="#24292f">name</text>
+  <text x="130" y="110" font-family="Consolas, monospace" font-size="13" fill="#57606a">varchar(100)</text>
+
+  <!-- matches -->
+  <rect x="580" y="30" width="290" height="150" rx="6" fill="#f6f8fa" stroke="#d0d7de"/>
+  <rect x="580" y="30" width="290" height="30" rx="6" fill="#eaeef2" stroke="#d0d7de"/>
+  <rect x="580" y="52" width="290" height="8" fill="#eaeef2"/>
+  <text x="596" y="50" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="600" fill="#24292f">matches</text>
+  <text x="596" y="80" font-family="Consolas, monospace" font-size="13" fill="#24292f">id</text>
+  <text x="670" y="80" font-family="Consolas, monospace" font-size="13" fill="#57606a">integer</text>
+  <line x1="580" y1="90" x2="870" y2="90" stroke="#d8dee4"/>
+  <text x="596" y="110" font-family="Consolas, monospace" font-size="13" fill="#24292f">player1</text>
+  <text x="670" y="110" font-family="Consolas, monospace" font-size="13" fill="#57606a">integer</text>
+  <line x1="580" y1="120" x2="870" y2="120" stroke="#d8dee4"/>
+  <text x="596" y="140" font-family="Consolas, monospace" font-size="13" fill="#24292f">player2</text>
+  <text x="670" y="140" font-family="Consolas, monospace" font-size="13" fill="#57606a">integer</text>
+  <line x1="580" y1="150" x2="870" y2="150" stroke="#d8dee4"/>
+  <text x="596" y="170" font-family="Consolas, monospace" font-size="13" fill="#24292f">winner</text>
+  <text x="670" y="170" font-family="Consolas, monospace" font-size="13" fill="#57606a">integer</text>
+
+  <!-- связи -->
+  <line x1="580" y1="105" x2="450" y2="105" stroke="#57606a" stroke-width="1.5"/>
+  <line x1="580" y1="135" x2="450" y2="135" stroke="#57606a" stroke-width="1.5"/>
+  <line x1="580" y1="165" x2="450" y2="165" stroke="#57606a" stroke-width="1.5"/>
+  <line x1="450" y1="105" x2="450" y2="165" stroke="#57606a" stroke-width="1.5"/>
+  <line x1="450" y1="75" x2="450" y2="105" stroke="#57606a" stroke-width="1.5"/>
+  <line x1="450" y1="75" x2="322" y2="75" stroke="#57606a" stroke-width="1.5" marker-end="url(#arrow)"/>
+</svg>

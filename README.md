@@ -6,26 +6,22 @@ REST API для подсчёта очков в теннисном матче и 
 Подробное техническое задание доступно по ссылке:
 [ТЗ проекта](https://zhukovsd.github.io/java-backend-learning-course/projects/tennis-scoreboard/)
 
-![CI](https://github.com/kam1len58/TennisScoreBoard/actions/workflows/ci.yml/badge.svg)
-
 ## Ссылка на приложение
-Приложение не задеплоено, запускается локально: http://localhost:5108
+Приложение запускается локально: http://localhost:5108
 (порт можно изменить в файле `TennisScoreBoard.API/Properties/launchSettings.json`)
 
 ---
 
-Приложение написано на языке C# в ООП-стиле с использованием:
+Используемые технологии:
 
-*   **ASP.NET Core Web API** (.NET 10)
+*   **ASP.NET Core Web API**
 *   **REST API**
-*   **Swagger UI** (документация API): http://localhost:5108/swagger
-*   **Dapper + Npgsql**
+*   **Swagger UI**
+*   **Dapper**
 *   **PostgreSQL**
-*   **xUnit** (31 юнит-тест бизнес-логики)
-*   **GitHub Actions** (CI: restore → build → test)
-*   **Docker** (Dockerfile в `TennisScoreBoard.API`)
-
----
+*   **xUnit**
+*   **GitHub Actions**
+*   **Docker** 
 
 ## Запуск
 
@@ -39,9 +35,6 @@ dotnet run --project TennisScoreBoard.API
 dotnet test TennisScoreBoard.Tests/TennisScoreBoard.Tests.csproj
 ```
 
-Незавершённые матчи хранятся в памяти приложения (в потокобезопасной коллекции), поэтому после перезапуска они пропадают — это поведение по ТЗ.
-
----
 
 ## База данных:
 
@@ -71,7 +64,6 @@ dotnet test TennisScoreBoard.Tests/TennisScoreBoard.Tests.csproj
 
 В БД сохраняются только доигранные матчи, в момент завершения матча.
 
----
 
 ## Реализованные запросы:
 * **GET-запросы**
@@ -109,9 +101,6 @@ dotnet test TennisScoreBoard.Tests/TennisScoreBoard.Tests.csproj
   "winnerName": null
 }
 ```
-
-В тай-брейке поле `points` равно `null`, а `tieBreakPoints` содержит очки тай-брейка.
-
 В случае ошибки ответ содержит сообщение:
 
 ```json
@@ -125,15 +114,6 @@ dotnet test TennisScoreBoard.Tests/TennisScoreBoard.Tests.csproj
 ## Схема базы данных
 
 ```
-players                          matches
-+----+--------------+            +----+---------+---------+--------+
-| id | name         |            | id | player1 | player2 | winner |
-+----+--------------+            +----+---------+---------+--------+
-   ^                                |         |         |
-   |                                |         |         |
-   +--------------------------------+         |         |
-   +------------------------------------------+         |
-   +----------------------------------------------------+
+![Схема базы данных](documents/db_schema.svg)
 ```
 
-Матч ссылается на `players` трижды: первый игрок, второй игрок, победитель.
