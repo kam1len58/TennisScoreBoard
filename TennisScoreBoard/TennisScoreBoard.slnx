@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="TennisScoreBoard.API/TennisScoreBoard.API.csproj" />
+  <Project Path="TennisScoreBoard.BLL/TennisScoreBoard.BLL.csproj" />
+  <Project Path="TennisScoreBoard.DAL/TennisScoreBoard.DAL.csproj" />
+  <Project Path="TennisScoreBoard.Models/TennisScoreBoard.Models.csproj" />
+  <Project Path="TennisScoreBoard.Tests/TennisScoreBoard.Tests.csproj" Id="9e2925be-b7c1-4b8a-97dc-1d50cd630afe" />
+</Solution>
