@@ -10,9 +10,8 @@ REST API для подсчёта очков в теннисном матче и 
 Приложение запускается локально: http://localhost:5108
 (порт можно изменить в файле `TennisScoreBoard.API/Properties/launchSettings.json`)
 
----
 
-Используемые технологии:
+## Используемые технологии:
 
 *   **ASP.NET Core Web API**
 *   **REST API**
@@ -109,11 +108,8 @@ dotnet test TennisScoreBoard.Tests/TennisScoreBoard.Tests.csproj
 }
 ```
 
----
-
 ## Схема базы данных
 
-```
 ![Схема базы данных](documents/db_schema.svg)
-```
+
 
